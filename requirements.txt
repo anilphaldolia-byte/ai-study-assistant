@@ -1,0 +1,10 @@
+streamlit
+pymupdf
+numpy
+pandas
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-google-genai
+python-dotenv
