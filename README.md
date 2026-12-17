@@ -1,5 +1,7 @@
 # AI Study Assistant — Production Hybrid RAG Engine
 
+**Live Demo:** [https://ai-study-assistant-deqeumzt8qnechhf3cokfe.streamlit.app](https://ai-study-assistant-deqeumzt8qnechhf3cokfe.streamlit.app)
+
 An end-to-end Retrieval-Augmented Generation (RAG) study and exam-preparation platform built with **Python, Streamlit, LangChain, NumPy, PyMuPDF, and Gemini 3.5 Flash-Lite**. Designed to parse dense academic PDFs (including scanned pages and mathematical equations), retrieve exact context with zero hallucination, and evaluate student readiness via an interactive Viva grader and automated RAG benchmark suite.
 
 ## System Architecture
