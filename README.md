@@ -35,6 +35,16 @@ An end-to-end Retrieval-Augmented Generation (RAG) study and exam-preparation pl
 * **Interactive Viva & Exam Grader:** Generates difficulty-calibrated exam questions from indexed notes and grades student answers out of 10 with missing-concept diagnostics.
 * **Automated RAG Evaluation Suite (LLM-as-a-Judge):** Generates synthetic Q&A test pairs from uploaded documents and measures **Context Recall**, **Faithfulness**, and **Answer Relevance**.
 
+## Evaluation Results (Live Benchmark)
+
+Evaluated via the built-in **LLM-as-a-Judge** suite (`gemini-3.5-flash-lite`) with **2-Stage LLM Re-ranking** enabled across multi-PDF technical study notes (`Module 1` & `Module 2`, 4 synthetic test queries):
+
+| Metric | Score |
+| :--- | :--- |
+| Context Recall | 100.0% |
+| Faithfulness | 100.0% |
+| Answer Relevance | 100.0% |
+
 ## Tech Stack
 
 * **Frontend & UI:** Streamlit
